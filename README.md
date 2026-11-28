@@ -1,8 +1,6 @@
 ## git-commiters [![npm](https://img.shields.io/npm/v/git-commiters.svg)](https://npmjs.org/package/git-commiters)
 
-[![Build Status](https://img.shields.io/travis/snowyu/git-commiters.js/master.svg)](http://travis-ci.org/snowyu/git-commiters.js)
-[![Code Climate](https://codeclimate.com/github/snowyu/git-commiters.js/badges/gpa.svg)](https://codeclimate.com/github/snowyu/git-commiters.js)
-[![Test Coverage](https://codeclimate.com/github/snowyu/git-commiters.js/badges/coverage.svg)](https://codeclimate.com/github/snowyu/git-commiters.js/coverage)
+[![CI](https://github.com/snowyu/git-commiters.js/actions/workflows/node.js.yml/badge.svg)](https://github.com/snowyu/git-commiters.js/actions/workflows/node.js.yml)
 [![downloads](https://img.shields.io/npm/dm/git-commiters.svg)](https://npmjs.org/package/git-commiters)
 [![license](https://img.shields.io/npm/l/git-commiters.svg)](https://npmjs.org/package/git-commiters)
 
