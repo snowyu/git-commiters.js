@@ -7,6 +7,6 @@ module.exports = (aOptions)->
     if fs.existsSync(gitDir)
       result = gitDir
     else
-      throw new TypeError 'invalid .git repository at "'+ gitDir +'"'
+      throw new TypeError 'invalid .git repository at "' + (gitDir) + '"'
   result
 
