@@ -41,7 +41,24 @@ gitCommiters('.', function(err, result){
     * gitDir *(String)*: the git directory(`.git`).
     * revisionRange *(String)*: Show only commits in the specified revision range.
       It defaults to `HEAD`. You can specify a branch too. More details to see [gitrevisions](http://git-scm.com/docs/gitrevisions)
+      The value is passed to `git` as one single argument, so it must be a revision, not an option
+      (a value starting with `-` throws a `TypeError`).
     * path *(String)*: list commiters only for the specified path(file). defaults to all.
+      The value is passed to `git` as one single argument after `--`, shell metacharacters are
+      not interpreted.
+  * only these `child_process` options are forwarded from `options`: `cwd`, `env`, `encoding`,
+    `timeout`, `killSignal`, `maxBuffer`, `uid`, `gid`, `windowsHide`. `shell` is ignored on purpose.
+
+## Security
+
+`git` is always executed with `child_process.execFile` and an argument array, never through a
+shell. Values coming from user input (`gitDir`, `revisionRange`, `path`) are therefore passed to
+`git` as literal arguments and cannot be used to run other commands.
+
+Please report vulnerabilities privately via
+[GitHub security advisories](https://github.com/snowyu/git-commiters.js/security/advisories/new)
+instead of opening a public issue. See the
+[published advisories](https://github.com/snowyu/git-commiters.js/security/advisories) for past reports.
 
 [semver]: http://semver.org
 [mocha]: http://mochajs.org/
